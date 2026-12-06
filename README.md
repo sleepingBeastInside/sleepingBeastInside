@@ -58,7 +58,7 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506](https://www.youtube.com/watch?v=69lmLakvDdE)
+- [Threat of AI Superintelligence | Lex Fridman Podcast #506](https://www.youtube.com/watch?v=69lmLakvDdE)
 - [GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &amp; Money | Lex Fridman Podcast #505](https://www.youtube.com/watch?v=v1X9Fqs5a14)
 - [Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504](https://www.youtube.com/watch?v=2hJkprFnzhY)
 - [AI Crisis in Math: Navier-Stokes, Riemann Hypothesis &amp; Complexity Theory | Lex Fridman Podcast #503](https://www.youtube.com/watch?v=ZAzWPE9CItg)
