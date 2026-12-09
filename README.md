@@ -62,7 +62,7 @@
 - [GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &amp; Money | Lex Fridman Podcast #505](https://www.youtube.com/watch?v=v1X9Fqs5a14)
 - [Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504](https://www.youtube.com/watch?v=2hJkprFnzhY)
 - [AI Crisis in Math: Navier-Stokes, Riemann Hypothesis &amp; Complexity Theory | Lex Fridman Podcast #503](https://www.youtube.com/watch?v=ZAzWPE9CItg)
-- [Taiwan Night Market Experience w/ Jensen Huang | Lex Fridman](https://www.youtube.com/watch?v=FGCP2F_7rQk)
+- [Inside Taiwan&#39;s Night Markets &amp; AI Revolution w/ Jensen Huang &amp; Lex Fridman](https://www.youtube.com/watch?v=FGCP2F_7rQk)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/)
