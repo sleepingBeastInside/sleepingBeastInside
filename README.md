@@ -58,7 +58,7 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Future of AI &amp; Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA)
+- [Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA)
 - [Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506](https://www.youtube.com/watch?v=69lmLakvDdE)
 - [GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &amp; Money | Lex Fridman Podcast #505](https://www.youtube.com/watch?v=v1X9Fqs5a14)
 - [Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504](https://www.youtube.com/watch?v=2hJkprFnzhY)
