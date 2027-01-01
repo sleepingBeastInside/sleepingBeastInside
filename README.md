@@ -58,7 +58,7 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [AI Breaking Cryptography, Encryption, Security, Hacking, Spying &amp; Privacy | Lex Fridman Podcast #508](https://www.youtube.com/watch?v=NljjYWP_4g0)
+- [AI Threat to Security, Encryption, Cryptography, Privacy, NSA &amp; Spying | Lex Fridman Podcast #508](https://www.youtube.com/watch?v=NljjYWP_4g0)
 - [Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA)
 - [Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506](https://www.youtube.com/watch?v=69lmLakvDdE)
 - [GTA 6, Crime, Money, Prison Gangs &amp; Biggest Jewelry Thief in US History | Lex Fridman Podcast #505](https://www.youtube.com/watch?v=v1X9Fqs5a14)
